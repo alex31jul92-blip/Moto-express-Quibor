@@ -51,7 +51,7 @@
         rel="noopener noreferrer"
         class="px-3.5 py-2 rounded-xl bg-[#FACC15] text-[#111827] font-bold text-xs sm:text-sm hover:bg-yellow-300 transition-colors"
       >
-        WhatsApp
+        0424-5598203
       </a>
     </div>
   </header>
@@ -59,39 +59,74 @@
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-12">
     <section class="text-center space-y-4">
       <span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-yellow-400/15 text-[#FACC15] border border-yellow-400/30">
-        Quíbor · Estado Lara
+        Servicio activo en Quíbor, Estado Lara
       </span>
       <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
-        Traslados rápidos en moto sin rodeos
+        Tu moto taxi de confianza en <span class="text-[#FACC15]">Quíbor</span>
       </h1>
       <p class="text-gray-300 max-w-2xl mx-auto text-sm sm:text-base">
-        Consulta nuestras tarifas fijas, calcula tu viaje al instante y confirma por WhatsApp al <strong class="text-white">0424-5598203</strong>.
+        Llega rápido, seguro y puntual a tu destino. Traslados urbanos, encomiendas y viajes hacia Tintorero, Barquisimeto y El Tocuyo a un toque de WhatsApp.
       </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+        <a
+          href="#pedir"
+          class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-[#FACC15] text-[#111827] font-extrabold hover:bg-yellow-300 transition-colors"
+        >
+          Pedir Moto por WhatsApp
+        </a>
+        <a
+          href="#tarifas"
+          class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-[#1F2937] border border-gray-700 text-white font-semibold hover:border-[#FACC15] transition-colors"
+        >
+          Ver Tarifas
+        </a>
+      </div>
     </section>
 
     <section id="tarifas" class="space-y-4">
-      <h2 class="text-xl sm:text-2xl font-bold text-white">Tarifas de rutas</h2>
+      <div class="space-y-1">
+        <h2 class="text-xl sm:text-2xl font-bold text-white">Tarifas de rutas</h2>
+        <p class="text-sm text-gray-400">Precios claros en dólares (o al cambio del día en Bs).</p>
+      </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
         <div class="bg-[#1F2937] border border-gray-700/80 rounded-2xl p-4 flex items-center justify-between">
-          <span class="font-semibold text-white">San Valentín - La Libertad</span>
+          <div>
+            <p class="font-semibold text-white">San Valentín - La Libertad</p>
+            <p class="text-xs text-gray-400">Urbano</p>
+          </div>
           <span class="text-[#FACC15] font-extrabold text-lg">$1</span>
         </div>
         <div class="bg-[#1F2937] border border-gray-700/80 rounded-2xl p-4 flex items-center justify-between">
-          <span class="font-semibold text-white">Quíbor - La Vigía</span>
+          <div>
+            <p class="font-semibold text-white">Quíbor - La Vigía</p>
+            <p class="text-xs text-gray-400">Urbano extendido</p>
+          </div>
           <span class="text-[#FACC15] font-extrabold text-lg">$3</span>
         </div>
         <div class="bg-[#1F2937] border border-gray-700/80 rounded-2xl p-4 flex items-center justify-between">
-          <span class="font-semibold text-white">Quíbor - Tintorero</span>
+          <div>
+            <p class="font-semibold text-white">Quíbor - Tintorero</p>
+            <p class="text-xs text-gray-400">Interurbano</p>
+          </div>
           <span class="text-[#FACC15] font-extrabold text-lg">$3</span>
         </div>
         <div class="bg-[#1F2937] border border-gray-700/80 rounded-2xl p-4 flex items-center justify-between">
-          <span class="font-semibold text-white">Quíbor - El Tocuyo</span>
+          <div>
+            <p class="font-semibold text-white">Quíbor - El Tocuyo</p>
+            <p class="text-xs text-gray-400">Interurbano</p>
+          </div>
           <span class="text-[#FACC15] font-extrabold text-lg">$5</span>
         </div>
         <div class="bg-[#1F2937] border border-gray-700/80 rounded-2xl p-4 flex items-center justify-between sm:col-span-2">
-          <span class="font-semibold text-white">Barquisimeto - Quíbor</span>
+          <div>
+            <p class="font-semibold text-white">Barquisimeto - Quíbor</p>
+            <p class="text-xs text-gray-400">Interurbano</p>
+          </div>
           <span class="text-[#FACC15] font-extrabold text-lg">$6</span>
         </div>
+      </div>
+      <div class="bg-[#1F2937] border border-gray-700/80 rounded-2xl p-4 text-xs sm:text-sm text-gray-300">
+        Tarifas referenciales. Los precios pueden variar ligeramente según la distancia exacta o el horario nocturno. Consulta el precio exacto por WhatsApp.
       </div>
     </section>
 
@@ -125,48 +160,4 @@
 
       <label class="block space-y-1.5">
         <span class="text-xs font-semibold uppercase tracking-wider text-gray-300">Punto de referencia (opcional)</span>
-        <input id="referencia" type="text" placeholder="Ej. Sector Ceiba 2, plaza Bolívar..." class="w-full rounded-xl bg-[#111827] border border-gray-700 px-3.5 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#FACC15]" />
-      </label>
-
-      <div class="rounded-xl bg-[#111827] border border-yellow-400/30 p-4 flex items-center justify-between">
-        <span class="text-sm text-gray-300">Total estimado</span>
-        <span id="total" class="text-2xl font-extrabold text-[#FACC15]">$1</span>
-      </div>
-
-      <a
-        id="btn-whatsapp"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="w-full inline-flex items-center justify-center rounded-xl bg-[#FACC15] text-[#111827] font-extrabold py-3.5 px-5 hover:bg-yellow-300 transition-colors"
-      >
-        Solicitar por WhatsApp (0424-5598203)
-      </a>
-    </section>
-  </main>
-
-  <script>
-    const rutaEl = document.getElementById('ruta');
-    const cantidadEl = document.getElementById('cantidad');
-    const refEl = document.getElementById('referencia');
-    const totalEl = document.getElementById('total');
-    const btnWa = document.getElementById('btn-whatsapp');
-
-    function actualizarPedido() {
-      const [ruta, precioStr] = rutaEl.value.split('|');
-      const cantidad = Number(cantidadEl.value) || 1;
-      const total = (Number(precioStr) || 0) * cantidad;
-      const ref = refEl.value.trim();
-
-      totalEl.textContent = `$${total}`;
-      const texto = `Hola Moto Express Quíbor, quiero solicitar servicio:%0A- Ruta: ${encodeURIComponent(ruta)}%0A- Cantidad: ${cantidad}%0A- Total estimado: $${total}${ref ? `%0A- Referencia: ${encodeURIComponent(ref)}` : ''}`;
-      btnWa.href = `https://wa.me/584245598203?text=${texto}`;
-    }
-
-    rutaEl.addEventListener('change', actualizarPedido);
-    cantidadEl.addEventListener('change', actualizarPedido);
-    refEl.addEventListener('input', actualizarPedido);
-    actualizarPedido();
-  </script>
-</body>
-</html>
+        <input id="referencia" type="text" placeholder="Ej. Sector Ceiba 2, plaza Bolívar..." class="w-full rounded-xl bg-[#111827] border border-gray-700 px-3.
